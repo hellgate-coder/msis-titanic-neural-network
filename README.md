@@ -2,6 +2,7 @@
 
 A small Keras neural network (one hidden layer, two neurons) that predicts Titanic passenger survival from age and fare, with hyperparameter tuning, train/test evaluation, and confusion matrices.
 
+**Author:** Vishesh Kumar
 **Course:** BIS 581, Central Michigan University (M.S. Information Systems)
 **Term:** December 2026
 **Tools:** Python, pandas, scikit-learn, TensorFlow / Keras, matplotlib, Google Colab
