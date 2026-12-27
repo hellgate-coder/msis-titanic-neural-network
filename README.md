@@ -68,7 +68,7 @@ Can a small neural network predict whether a Titanic passenger survived, using o
 
 ## Files
 
-- `BIS 581 Project 7.pdf`: the Colab notebook printed to PDF (code and outputs)
+The notebook PDF was removed from this repository pending confirmation of its original author. The README describes the project and results.
 
 ## Running it
 
